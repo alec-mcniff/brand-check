@@ -52,6 +52,22 @@
 <script type="application/json" id="posts-manifest">
 [
   {
+    "slug": "protect-college-sports-act-impact",
+    "category": "College Sports · NIL & Contracts",
+    "title": "College Sports Gets a Federal Rulebook",
+    "deck": "The Protect College Sports Act will impose national rules on athlete compensation, recruiting, transfers, and coaching contracts. The next changes will come from how the industry adapts to them.",
+    "author": "Alec McNiff",
+    "readTime": "4 min read"
+  },
+  {
+    "slug": "beyond-the-sponsored-post",
+    "category": "Advertising · NIL & Endorsements",
+    "title": "Beyond the Sponsored Post: When Does an Athlete’s Social Media Activity Become an Endorsement?",
+    "deck": "An athlete’s disclosure obligations can extend beyond scheduled social media posts, and a brand’s decision to reuse that content may create separate disclosure obligations.",
+    "author": "Alec McNiff",
+    "readTime": "5 min read"
+  },
+  {
     "slug": "ambush-marketing-and-the-2026-world-cup-what-non-sponsors-can-and-cant-do",
     "category": "Trademark · Advertising",
     "title": "Ambush Marketing and the 2026 World Cup: What Non-Sponsors Can (and Can’t) Do",
@@ -347,7 +363,6 @@
 
   <header class="masthead">
     <a href="index.html" class="wordmark">Brand <span class="amp">Check</span></a>
-    <div class="wordmark-sub">Trademark · Copyright · Advertising · NIL</div>
   </header>
 
   <nav class="catnav">
@@ -369,7 +384,6 @@
   <section class="recent" id="recent"></section>
 
   <section class="about" id="about">
-    <div class="ava">A<span style="color:var(--accent)">M</span></div>
     <div class="who">
       <div class="lab">About the editor</div>
       <h4>Alec McNiff</h4>
@@ -391,7 +405,7 @@
 
   <footer>
     <div class="foot-top">
-      <a href="index.html" class="foot-mark">Brand <span class="amp">Check</span></a>
+      <a href="index.html" class="wordmark">Brand <span class="amp">Check</span></a>
       <div class="foot-links">
         <a href="#archive">Archive</a>
         <a href="#about">About</a>
@@ -403,7 +417,6 @@
       </div>
       <div style="text-align:right">
         <div>© 2026 Brand Check</div>
-        <div style="margin-top:6px">Set in Source Serif &amp; Inter</div>
       </div>
     </div>
   </footer>
@@ -541,7 +554,7 @@
     }
     archiveMore.textContent = 'Browse all articles →';
     archiveMore.href = '?cat=Trademark';
-    recentEl.innerHTML = '';
+    recentEl.innerHTML = archivePosts.map(cardHtml).join('');
   }
 </script>
 </body>
