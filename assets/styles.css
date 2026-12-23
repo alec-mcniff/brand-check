@@ -432,3 +432,7 @@ footer{padding:48px 0 56px}
   .about .who h4{font-size:24px}
   .foot-mark{font-size:26px}
 }
+
+
+/* Use the publication serif for navigation, labels, and metadata. */
+:root { --mono: var(--serif); }
