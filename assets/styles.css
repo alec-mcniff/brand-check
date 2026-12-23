@@ -436,3 +436,8 @@ footer{padding:48px 0 56px}
 
 /* Use the publication serif for navigation, labels, and metadata. */
 :root { --mono: var(--serif); }
+
+
+/* The editor biography is a single content column. */
+.about { grid-template-columns: minmax(0, 1fr); }
+.about .who { min-width: 0; max-width: 720px; }
